@@ -1,2 +1,0 @@
-# Strony-GP
-PRIVATE USAGE
